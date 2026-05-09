@@ -1,0 +1,1 @@
+Add your mom.jpg and music.mp3 inside public folder.
