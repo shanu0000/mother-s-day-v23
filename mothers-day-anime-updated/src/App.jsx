@@ -93,7 +93,7 @@ export default function MothersDayApp() {
       <div className="w-full max-w-md bg-white/50 backdrop-blur-xl rounded-[35px] shadow-2xl border border-white/40 p-6 text-center relative z-10">
 
         <img
-          src="/mom.jpg"
+          src="/mom.jpeg"
           alt="mom"
           className="w-52 h-52 object-cover rounded-3xl mx-auto shadow-xl border-4 border-white"
         />
